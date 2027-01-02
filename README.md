@@ -2,7 +2,7 @@
 
 One helper for your computer, your day and your shop.
 
-Ask JARVIS in Hindi, English or a mix of both. It reads a PDF, a photo or your screen, keeps notes and reminders, opens programs, sums up a video, writes letters and looks things up on the web. If you sell on Amazon, Flipkart, Meesho or Shopify, it also puts orders, returns, stock, bills, profit and reviews in one place.
+Ask JARVIS in Hindi, English or a mix of both. It reads a PDF, a photo or your screen, keeps notes and reminders, opens programs, sums up a video, writes letters and looks things up on the web. If you sell on Amazon, Flipkart, Meesho, Myntra or Shopify, it also puts orders, returns, stock, bills, profit and reviews in one place.
 
 It has two looks. Simple mode has big buttons and plain words. Advanced mode opens the whole workshop. It runs on a Windows computer and opens on an Android phone, and nothing goes to a marketplace without your yes.
 

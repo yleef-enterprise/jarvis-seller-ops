@@ -88,4 +88,13 @@
     if(v.readyState)v.currentTime=t;else v.addEventListener('loadedmetadata',function(){v.currentTime=t;},{once:true});
     v.play();
   });});
+  var stick=d.querySelector('.stick');
+  if(stick&&'IntersectionObserver' in window){
+    var shown={},io=new IntersectionObserver(function(list){
+      list.forEach(function(e){shown[e.target.id||'hero']=e.isIntersecting;});
+      var on=!shown.hero&&!shown.sale&&!shown.contact;
+      stick.classList.toggle('on',on);d.body.classList.toggle('sticky-room',on);
+    });
+    ['.hero','#sale','#contact'].forEach(function(s){var e=d.querySelector(s);if(e)io.observe(e);});
+  }
 })();

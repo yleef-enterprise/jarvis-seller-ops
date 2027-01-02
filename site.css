@@ -163,7 +163,7 @@ footer p{margin-right:auto}
 .after{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.4rem 2rem}.after a{color:#fff;font-weight:600;font-size:1.1rem;padding:.7rem 0}
 .advgo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem 3rem;margin-top:3.4rem;padding-top:2rem;border-top:1px solid #2b3150;scroll-margin-top:2rem}.advgo p{max-width:62ch}
 .big3{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15}
-footer a,.hero .small a{display:inline-block;padding:.65rem 0;margin:-.35rem 0}
+footer a,.hero .small a,.sale .cols p a{display:inline-block;padding:.65rem 0;margin:-.35rem 0}
 html[lang="hi-Latn"] .qs small:not(.k){display:none}
 @media(max-width:600px){.down li{grid-template-columns:5.6rem minmax(0,1fr);gap:1rem}.down b{font-size:2.9rem}}
 .adv .scenes button{color:#e8f6ff;border-top-color:#27435f}.adv .scenes button:hover{color:#7fe9ff}.adv .scenes b{color:#7fe9ff}
@@ -190,3 +190,49 @@ html[lang="hi-Latn"] .qs small:not(.k){display:none}
 .bar nav a.buy:hover{color:var(--ink);background:#ffc83d;text-decoration:none}
 @media(max-width:900px){.checks>div{grid-template-columns:minmax(0,1fr)}.checks p{grid-column:1}.checks h2{grid-row:auto}.ask .talk{min-height:0;margin:.2rem 0 1rem}}
 @media(max-width:640px){.every{grid-template-columns:minmax(0,1fr)}.strip{overflow:visible}.strip img{width:100%;height:auto}.bar nav{justify-content:space-between;gap:0 .5rem}.bar nav a{font-size:1rem}.bar nav a.buy{padding:0 .65rem}.down li{grid-template-columns:7.2rem minmax(0,1fr)}}
+/* The parts that sell: price ticket, facts, what is in the box, questions, phone bar */
+.ticket{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.2rem .8rem;margin-top:1.6rem;padding:.75rem 1.3rem .75rem 2.5rem;background:var(--haldi);color:var(--ink);position:relative;clip-path:polygon(1.25rem 0,100% 0,100% 100%,1.25rem 100%,0 50%)}
+.ticket::before{content:"";position:absolute;left:1.15rem;top:50%;width:.72rem;height:.72rem;margin-top:-.36rem;border-radius:50%;background:var(--neel)}
+.ticket b{font-weight:700;font-size:1.75rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.ticket span{font-weight:600;font-size:1.02rem;line-height:1.25}
+.hero .ticket+.acts{margin-top:1.1rem}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.22);padding:1.5rem 0 1.9rem;margin:0}
+.facts li{padding:0 1.4rem;border-left:1px solid rgba(255,255,255,.18)}
+.facts li:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-weight:700;font-size:1.9rem;line-height:1.1;color:var(--haldi);font-variant-numeric:tabular-nums}
+.facts span{display:block;margin-top:.3rem;color:#dfe4ff;font-size:1.02rem;line-height:1.35}
+.hero.tight{padding-bottom:2.4rem}
+.box{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:3rem;align-items:start;margin-top:2.2rem}
+.slip{background:#fff;border:2px solid var(--line);border-radius:12px;padding:.3rem 1.4rem}
+.slip li{display:grid;grid-template-columns:1.7rem minmax(0,1fr);gap:.9rem;padding:1.05rem 0;border-top:2px dashed var(--line)}
+.slip li:first-child{border-top:0}
+.slip li::before{content:"";width:1.55rem;height:1.55rem;margin-top:.1rem;border-radius:6px;background:var(--mehendi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/1.15rem no-repeat}
+.slip strong{display:block;font-weight:600}
+.slip span{display:block;color:#2b3160;font-size:1.05rem;margin-top:.15rem}
+.box .offer{border:2px solid var(--neel);position:sticky;top:1.2rem}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.4rem;align-items:start;margin-top:2.2rem}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:10px;padding:0 1.2rem}
+.faq details[open]{border-color:var(--neel2)}
+.faq summary{cursor:pointer;font-weight:600;line-height:1.3;padding:1rem 2.2rem 1rem 0;min-height:44px;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.6rem;font-weight:500;color:var(--neel2)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding-bottom:1.15rem;color:#2b3160}
+.stick{display:none;position:fixed;left:0;right:0;bottom:0;z-index:8;align-items:center;justify-content:space-between;gap:.8rem;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--neel);color:#fff;box-shadow:0 -6px 20px rgba(5,11,28,.35)}
+.stick p{margin:0;line-height:1.2;font-size:1rem}
+.stick p b{display:block;font-size:1.25rem}
+.stick .btn{padding:.7rem 1.1rem;font-size:1.05rem;min-height:44px}
+@media (max-width:700px){.stick.on{display:flex}body.sticky-room{padding-bottom:5rem}}
+@media (max-width:900px){
+ .box,.faq{grid-template-columns:minmax(0,1fr)}
+ .box .offer{position:static}
+ .facts{grid-template-columns:1fr 1fr;gap:1.1rem 0}
+ .facts li:nth-child(3){border-left:0;padding-left:0}
+}
+@media (max-width:420px){.facts b{font-size:1.55rem}.facts li{padding:0 .8rem}.ticket b{font-size:1.5rem}}
+.bar nav a.buy{gap:0}
+.box .fine{margin-top:1.2rem}
+@media(max-width:900px){.bar nav a.buy .wide{display:none}}
+.offer .ask-price+p{margin-top:.8rem}
+.offer .who{margin-top:1rem}
+@media(max-width:640px){.steps.four{grid-template-columns:1fr 1fr;gap:1.4rem 1rem}}
